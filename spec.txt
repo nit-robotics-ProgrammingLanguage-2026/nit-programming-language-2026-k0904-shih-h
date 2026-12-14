@@ -1,1 +1,6 @@
 # 1行に「入力 期待出力」を書く（5組）。
+Hello,World! hELLO,wORLD!
+abcXYZ123 ABCxyz123
+C_Language_2026 c_lANGUAGE_2026
+UPPER upper
+lower LOWER
